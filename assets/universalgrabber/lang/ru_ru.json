@@ -1,0 +1,11 @@
+{
+  "block.universalgrabber.grabber": "Универсальный физический захват",
+  "universalgrabber.mode.physics": "Выгрузка: оставить физическим",
+  "universalgrabber.mode.blocks": "Выгрузка: поставить блоками",
+  "block.universalgrabber.grabber.tooltip.summary": "Перемещает _склеенный груз_ вместе с канатным шкивом.",
+  "block.universalgrabber.grabber.tooltip.condition1": "При импульсе редстоуна",
+  "block.universalgrabber.grabber.tooltip.behaviour1": "Первый импульс _захватывает_ груз перед рабочей гранью. Следующий — _отпускает_.",
+  "block.universalgrabber.grabber.tooltip.condition2": "При нажатии ПКМ гаечным ключом",
+  "block.universalgrabber.grabber.tooltip.behaviour2": "Переключает выгрузку: _оставить физическим_ или _поставить блоками_. Для установки выровняйте груз и освободите место.",
+  "itemGroup.universalgrabber": "Универсальный физический захват"
+}

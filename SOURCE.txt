@@ -1,0 +1,4 @@
+Recovered Java sources and resources for inspection (Vineflower 1.10.1).
+Local input: universal-grabber-0.1.23-alpha-4000-blocks-final.jar
+SHA-256: 39DCB9EEE92E309F07C7A78508FBEDD4A1B04F34A94C1592C6F9E3DD9146B661
+Original Gradle build scripts are not included.

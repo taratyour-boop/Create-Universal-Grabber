@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "universalgrabber:block/casing",
+    "up": "universalgrabber:block/face_on",
+    "north": "universalgrabber:block/casing",
+    "south": "universalgrabber:block/casing",
+    "east": "universalgrabber:block/casing",
+    "west": "universalgrabber:block/casing",
+    "particle": "universalgrabber:block/casing"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "block.universalgrabber.grabber": "Universal Grabber",
+  "universalgrabber.mode.physics": "Release: keep physical",
+  "universalgrabber.mode.blocks": "Release: place as blocks",
+  "block.universalgrabber.grabber.tooltip.summary": "Carries _glued cargo_ with a rope pulley.",
+  "block.universalgrabber.grabber.tooltip.condition1": "On a Redstone Pulse",
+  "block.universalgrabber.grabber.tooltip.behaviour1": "The first pulse _grips_ cargo at the working face. The next pulse _releases_ it.",
+  "block.universalgrabber.grabber.tooltip.condition2": "When Right-Clicked with a Wrench",
+  "block.universalgrabber.grabber.tooltip.behaviour2": "Switches between _keeping cargo physical_ and _placing it as blocks_. Align the load with the grid and leave room for placement.",
+  "itemGroup.universalgrabber": "Universal Grabber"
+}

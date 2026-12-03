@@ -1,0 +1,11 @@
+{
+  "block.universalgrabber.grabber": "Універсальний фізичний захват",
+  "universalgrabber.mode.physics": "Розвантаження: залишити фізичним",
+  "universalgrabber.mode.blocks": "Розвантаження: поставити блоками",
+  "block.universalgrabber.grabber.tooltip.summary": "Переміщує _склеєний вантаж_ разом із канатним шківом.",
+  "block.universalgrabber.grabber.tooltip.condition1": "Під час імпульсу редстоуну",
+  "block.universalgrabber.grabber.tooltip.behaviour1": "Перший імпульс _захоплює_ вантаж перед робочою гранню. Наступний — _відпускає_.",
+  "block.universalgrabber.grabber.tooltip.condition2": "Після натискання ПКМ гайковим ключем",
+  "block.universalgrabber.grabber.tooltip.behaviour2": "Перемикає режим: _залишити фізичним_ або _поставити блоками_. Для встановлення вирівняйте вантаж і звільніть місце.",
+  "itemGroup.universalgrabber": "Універсальний фізичний захват"
+}

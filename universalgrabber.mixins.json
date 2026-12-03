@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "grabber.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PistonBaseBlockMixin", "PistonMovingBlockEntityMixin"],
+  "injectors": {"defaultRequire": 1}
+}
